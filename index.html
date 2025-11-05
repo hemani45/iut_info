@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IUT Map - Accueil</title>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="container">
+    <img src='logo.png' alt="Logo IUT info" class="logo">
+
+    <h1>Bienvenue sur IUT info</h1>
+    <p>Explore et  découvrez toute les informations  à l'Institut Universitaire des Technologies de Ngaoundéré.</p>
+
+    <a href="choix_role.html" class="btn">Entrer dans l'application</a>
+  </div>
+
+  <footer>© 2025 IUT Map - Tous droits réservés</footer>
+</body>
+</html>
+<style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: url('accueil.jpg') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .logo {
+      width: 100px;
+      height: 100px;
+      border-radius: 50px;
+      object-fit: cover;
+      border: 2px solid #fca311;
+      box-shadow: 0 0 10px rgba(252, 163, 17, 0.6);
+      position: absolute;
+      top: -205px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #fca311;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      color: #e5e5e5;
+    }
+
+    .btn {
+      background-color: #fca311;
+      color: #fff;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #ffb703;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+  </style>

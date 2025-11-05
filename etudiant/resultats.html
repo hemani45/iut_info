@@ -1,0 +1,119 @@
+<!-- Fichier : resultats.html -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IUT Map - Résultats Étudiant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="result-box">
+    <h2>Informations disponibles</h2>
+
+    <!-- Zone dynamique à remplir en PHP -->
+    <div class="info-list">
+      <!-- Exemple d’un bloc d’information -->
+      <div class="info-item">
+        <h3>Planning</h3>
+        <p><strong>Date :</strong> 28 octobre 2025</p>
+        <p>Voici le planning des examens pour la semaine prochaine.</p>
+        <a href="../assets/pdf/planning_octobre.pdf" target="_blank">📄 Télécharger</a>
+      </div>
+
+      <!-- Autres blocs générés dynamiquement -->
+    </div>
+  </div>
+
+  <footer>© 2025 IUT Map - Tous droits réservés</footer>
+</body>
+</html>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+  }
+
+  body {
+    height: 100vh;
+    background: url('../accueil.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+  }
+
+  .result-box {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 40px 50px;
+    width: 600px;
+    max-width: 95%;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    text-align: left;
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #fca311;
+    text-transform: uppercase;
+  }
+
+  .info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .info-item {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 10px;
+    color: #fff;
+  }
+
+  .info-item h3 {
+    margin-bottom: 10px;
+    color: #ffb703;
+  }
+
+  .info-item p {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+  }
+
+  .info-item a {
+    color: #fca311;
+    text-decoration: underline;
+    font-weight: bold;
+  }
+
+  footer {
+    position: absolute;
+    bottom: 10px;
+    font-size: 0.85rem;
+    color: #ccc;
+    text-align: center;
+    width: 100%;
+  }
+</style>

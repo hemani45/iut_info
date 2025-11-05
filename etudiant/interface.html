@@ -1,0 +1,135 @@
+<!-- Fichier : interface.html -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IUT Map - Espace Étudiant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="student-box">
+    <h2>Accès aux informations</h2>
+    <form action="../php/filtrer.php" method="POST">
+      <select name="filiere" required>
+        <option value="">Choisir votre filière</option>
+        <option value="glo">GLO</option>
+        <option value="rsi">RSI</option>
+        <option value="rt">RT</option>
+        <option value="maka">MAKA</option>
+        <option value="iia">IIA</option>
+        <option value="gp">GP</option>
+        <option value="cie">CIE</option>
+      </select>
+
+      <select name="niveau" required>
+        <option value="">Choisir votre niveau</option>
+        <option value="niveau1">Niveau 1</option>
+        <option value="niveau2">Niveau 2</option>
+        <option value="licence">Licence</option>
+        <option value="master1">Master 1</option>
+        <option value="master2">Master 2</option>
+        <option value="doctorat">Doctorat</option>
+      </select>
+
+      <button type="submit" class="btn">Voir les informations</button>
+    </form>
+  </div>
+
+  <footer>© 2025 IUT Map - Tous droits réservés</footer>
+</body>
+</html>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+  }
+
+  body {
+    height: 100vh;
+    background: url('../accueil.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+  }
+
+  .student-box {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 40px 50px;
+    width: 500px;
+    max-width: 90%;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    text-align: center;
+  }
+
+  h2 {
+    margin-bottom: 20px;
+    color: #fca311;
+    text-transform: uppercase;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  select {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    outline: none;
+  }
+
+  select option {
+    color: #000;
+  }
+
+  .btn {
+    background-color: #fca311;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .btn:hover {
+    background-color: #ffb703;
+  }
+
+  footer {
+    position: absolute;
+    bottom: 10px;
+    font-size: 0.85rem;
+    color: #ccc;
+    text-align: center;
+    width: 100%;
+  }
+</style>
